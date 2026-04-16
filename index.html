@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Braindy Education - Jago Bahasa Inggris Sejak Dini</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        braindyBlue: '#3ABEF9',
+                        braindyYellow: '#FFD93D',
+                        braindySoftBlue: '#F0F9FF',
+                    },
+                    fontFamily: {
+                        sans: ['Lexend', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 antialiased">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="https://i.ibb.co.com/NdcY3Zz8/logo-bimbel.png" alt="Logo Braindy" class="h-14 w-auto">
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="hover:text-braindyBlue transition">Home</a>
+                    <a href="#program" class="hover:text-braindyBlue transition">Program</a>
+                    <a href="#biaya" class="hover:text-braindyBlue transition">Biaya</a>
+                </div>
+                <div>
+                    <a href="#" class="bg-braindyBlue text-white px-6 py-2.5 rounded-full font-semibold hover:bg-sky-500 hover:shadow-lg transition-all active:scale-95">Daftar Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient overflow-hidden pt-12 pb-20 lg:pt-24 lg:pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="flex-1 text-center lg:text-left">
+                    <span class="inline-block px-4 py-1.5 bg-braindyYellow/20 text-orange-600 rounded-full text-sm font-bold mb-6">
+                        📍 Bimbel SD Berkualitas di Singaraja
+                    </span>
+                    <h1 class="text-4xl lg:text-6xl font-bold leading-tight text-slate-900 mb-6">
+                        Bantu Si Kecil Jago <span class="text-braindyBlue">Bahasa Inggris</span> Sejak Dini!
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-10 max-w-xl mx-auto lg:mx-0">
+                        Belajar lebih berani, ekspresif, dan ceria dengan metode yang disesuaikan untuk anak-anak di Kota Singaraja.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                        <a href="#biaya" class="bg-braindyBlue text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-sky-500 shadow-xl shadow-blue-200 transition-all">Daftar Free Trial! </a>
+                    </div>
+                </div>
+                
+                <div class="flex-1 relative mt-16 lg:mt-0"> 
+                    <div class="absolute -top-14 right-10 lg:right-4 z-20 animate-float shadow-2xl rounded-3xl">
+                        <div class="bg-white text-slate-800 px-6 py-3.5 rounded-3xl shadow-lg border border-slate-100 font-bold text-sm lg:text-base bubble-tail whitespace-nowrap">
+                            🐘 Yuk belajar bareng <span class="text-braindyBlue">Gana</span> si gajah!
+                        </div>
+                    </div>
+                    <div class="absolute -z-10 w-72 h-72 bg-braindyYellow/30 rounded-full blur-3xl top-10 right-10 animate-pulse"></div>
+                    <img src="https://i.ibb.co.com/yBZp8Hzr/IMG-7688-JPG-removebg-preview.png" alt="Gana Maskot Braindy" class="w-full max-w-md mx-auto drop-shadow-2xl animate-float Relative">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="program" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 mb-4">Mengapa Belajar Bersama Kami?</h2>
+                <div class="w-24 h-1.5 bg-braindyYellow mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group p-8 rounded-3xl bg-braindySoftBlue border border-sky-100 hover:border-braindyBlue transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 text-center">
+                    <img src="https://i.ibb.co.com/3YrBdjHG/IMG-7686-JPG-removebg-preview.png" alt="Fun Learning" class="h-32 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                    <h3 class="text-xl font-bold mb-4">Fun Learning</h3>
+                    <p class="text-slate-600">Metode interaktif agar anak tidak bosan dan justru menanti kelas berikutnya.</p>
+                </div>
+                <div class="group p-8 rounded-3xl bg-amber-50 border border-amber-100 hover:border-braindyYellow transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 text-center">
+                    <img src="https://i.ibb.co.com/Dfrd0SKG/IMG-7456-1-removebg-preview.png" alt="Kelas Privat" class="h-32 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                    <h3 class="text-xl font-bold mb-4">Kelas Privat</h3>
+                    <p class="text-slate-600">Perhatian penuh dari pengajar untuk memastikan setiap anak berkembang maksimal.</p>
+                </div>
+                <div class="group p-8 rounded-3xl bg-sky-50 border border-sky-100 hover:border-braindyBlue transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 text-center">
+                    <img src="https://i.ibb.co.com/qMS06bN0/IMG-7687-JPG-removebg-preview.png" alt="Laporan Berkala" class="h-32 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                    <h3 class="text-xl font-bold mb-4">Laporan Berkala</h3>
+                    <p class="text-slate-600">Orang tua mendapatkan update progres kemampuan bahasa Inggris anak secara rutin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+        <div class="bg-braindyYellow rounded-[2.5rem] p-8 lg:p-12 relative overflow-hidden flex flex-col lg:flex-row items-center gap-10 shadow-xl border-none">
+            <div class="flex-1 z-10 text-center lg:text-left">
+                <div class="inline-block bg-white/40 px-3 py-1 rounded-full text-xs font-bold text-orange-700 mb-4 uppercase tracking-wider">Terbatas!</div>
+                <h2 class="text-2xl lg:text-4xl font-bold text-slate-900 mb-4 leading-snug">Promo Opening Braindy!</h2>
+                <p class="text-base lg:text-lg text-slate-800 font-medium mb-6 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+                    10 Pendaftar Pertama khusus bulan ini: <b>Gratis Biaya Pendaftaran + Free Paket Alat Tulis!</b>
+                </p>
+                <a href="#" class="bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold hover:bg-black transition-all inline-block shadow-md">Ambil Slot Promo Sekarang</a>
+            </div>
+            
+            <div class="flex-none lg:w-2/5 z-10 mt-8 lg:mt-0">
+                <div class="flex flex-row justify-center lg:justify-end items-end gap-2 lg:gap-3">
+                    <img src="https://i.ibb.co.com/JjXtDKmH/Braindy-promo-a.png" alt="Braindy promo a" class="h-32 lg:h-44 w-auto object-contain">
+                    <img src="https://i.ibb.co.com/Q3fQ2H7b/Braindy-promo-b.png" alt="Braindy promo b" class="h-32 lg:h-44 w-auto object-contain">
+                    <img src="https://i.ibb.co.com/BKqfWzSB/Braindy-promo-c.png" alt="Braindy promo c" class="h-32 lg:h-44 w-auto object-contain">
+                </div>
+            </div>
+            <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-white/20 rounded-full z-0"></div>
+        </div>
+    </section>
+
+    <section id="biaya" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 mb-4">Pilih Paket Belajar</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 items-end">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-lg transition-all">
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">1 Pertemuan</h4>
+                    <div class="flex items-baseline mb-6">
+                        <span class="text-4xl font-bold">50rb</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-slate-600">
+                        <li>✓ 90 Menit Sesi Belajar</li>
+                        <li>✓ Flashcards Interaktif</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl border-2 border-slate-200 font-bold hover:bg-slate-50 transition">Pilih Paket</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-[2.5rem] border-4 border-braindyBlue shadow-2xl relative scale-105">
+                    <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-braindyBlue text-white px-6 py-1.5 rounded-full text-sm font-bold uppercase">Hemat</div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">4 Pertemuan</h4>
+                    <div class="flex items-baseline mb-6">
+                        <span class="text-5xl font-bold">180rb</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-slate-600">
+                        <li>✓ Free trial class</li>
+                        <li>✓ 90 menit sesi belajar</li>
+                        <li>✓ 1x pertemuan dalam seminggu</li>
+                        <li>✓ Jadwal Fleksibel</li>
+                        <li>✓ Laporan Hasil Belajar</li>
+                    </ul>
+                    <button class="w-full py-4 rounded-2xl bg-braindyBlue text-white font-bold text-lg hover:bg-sky-500 transition-all">Pilih Paket</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-lg transition-all">
+                    <div class="mb-4"><span class="bg-green-100 text-green-700 px-3 py-1 rounded text-xs font-bold uppercase font-bold tracking-wider">Super Hemat</span></div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">8 Pertemuan</h4>
+                    <div class="flex items-baseline mb-6">
+                        <span class="text-4xl font-bold">360rb</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-slate-600">
+                        <li>✓ Free trial class</li>
+                        <li>✓ Intensif 2x Seminggu</li>
+                        <li>✓ 90 menit sesi belajar</li>
+                        <li>✓ Jadwal Fleksibel</li>
+                        <li>✓ Laporan Hasil Belajar</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl border-2 border-slate-200 font-bold hover:bg-slate-50 transition">Pilih Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-16 text-center md:text-left">
+                <div>
+                    <img src="https://i.ibb.co.com/NdcY3Zz8/logo-bimbel.png" alt="Logo Braindy Footer" class="h-20 w-auto mb-6 mx-auto md:mx-0 bg-white p-2 rounded-xl">
+                    <p class="text-slate-400">Pusat bimbel Bahasa Inggris interaktif untuk anak SD di Singaraja. Membangun karakter percaya diri melalui bahasa.</p>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6 text-braindyYellow uppercase tracking-widest text-sm">Alamat Kami</h5>
+                    <p class="text-slate-400 leading-relaxed">
+                        Kec. Buleleng, Kota Singaraja<br>
+                        Bali, Indonesia
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6 text-braindyYellow uppercase tracking-widest text-sm">Ikuti Kami</h5>
+                    <div class="flex flex-col space-y-4 items-center md:items-start font-medium">
+                        
+                        <a href="https://www.instagram.com/braindyeducation/" target="_blank" rel="noopener noreferrer" class="relative z-30 group flex items-center text-slate-400 hover:text-white transition-all">
+                            <span class="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-lg mr-3 group-hover:bg-pink-600 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </span>
+                            Instagram
+                        </a>
+
+                        <a href="#" class="relative z-30 group flex items-center text-slate-400 hover:text-white transition-all">
+                            <span class="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-lg mr-3 group-hover:bg-blue-600 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                            </span>
+                            Facebook
+                        </a>
+
+                        <a href="#" class="relative z-30 group flex items-center text-slate-400 hover:text-white transition-all">
+                            <span class="w-10 h-10 flex items-center justify-center bg-slate-800 rounded-lg mr-3 group-hover:bg-black transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-3.19.06-6.39.07-9.58z"/></svg>
+                            </span>
+                            Tiktok
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; 2026 Braindy Education Singaraja.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
